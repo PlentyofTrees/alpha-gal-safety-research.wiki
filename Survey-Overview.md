@@ -1,8 +1,8 @@
-## Survey Overview
+# Survey Overview
 
 This research includes a survey instrument developed as part of an exploratory effort to better understand experiences related to food allergies and dietary restrictions.
 
-### Research Purpose
+## Research Purpose
 
 The purpose of the survey is to explore how individuals experience and manage food-related risk in everyday contexts. Rather than focusing on clinical diagnosis or treatment outcomes, the survey emphasizes lived experience, decision-making, and risk management strategies.
 
@@ -24,7 +24,7 @@ These experiences provide important context for understanding broader challenges
 
 ---
 
-### Survey Development Approach
+## Survey Development Approach
 
 Survey questions are being developed with an emphasis on clarity, neutrality, and accessibility for a general audience. Care has been taken to avoid clinical, diagnostic, or medical language, and to minimize the collection of identifying information.
 
@@ -34,7 +34,7 @@ The survey is exploratory in nature and is not intended to be diagnostic, prescr
 
 ---
 
-### Survey Status and Data Handling
+## Survey Status and Data Handling
 
 Survey development is currently underway as part of Phase 1 exploratory research. An updated, non-identifying overview of the survey approach is planned to be shared by mid-January 2026.
 
