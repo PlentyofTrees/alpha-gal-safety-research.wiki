@@ -1,3 +1,5 @@
+
+# Is there a VA disability rating for alpha‐gal syndrome?
 Working question: Is alpha-gal syndrome explicitly listed in the VA Schedule for Rating Disabilities, or only addressed through analogous conditions?
 
 What to look for (public sources):
